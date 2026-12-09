@@ -1,0 +1,26 @@
+{
+  "itemId" : "_z2Y84OfvEfG-390OMrK9hg",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_Kj93UOgMEfG-390OMrK9hg",
+    "parameterList" : [ {
+      "id" : "_KkteNOgMEfG-390OMrK9hg",
+      "name" : "cnx_snowflake_account"
+    }, {
+      "id" : "_KkteNugMEfG-390OMrK9hg",
+      "name" : "cnx_snowflake_password"
+    }, {
+      "id" : "_KkteN-gMEfG-390OMrK9hg",
+      "name" : "cnx_snowflake_database"
+    }, {
+      "id" : "_KkteOOgMEfG-390OMrK9hg",
+      "name" : "cnx_snowflake_warehouse"
+    }, {
+      "id" : "_KkteOegMEfG-390OMrK9hg",
+      "name" : "cnx_snowflake_userId"
+    }, {
+      "id" : "_KkteOugMEfG-390OMrK9hg",
+      "name" : "cnx_snowflake_dbSchema_bronze"
+    } ]
+  } ]
+}
