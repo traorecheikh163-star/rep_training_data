@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMapper="http://www.talend.org/mapper" xmlns:TalendProperties="http://www.talend.org/properties" xmlns:model="http://www.talend.com/joblet.ecore">
+  <model:JobletProcess defaultContext="Default" jobType="Standard">
+    <context confirmationNeeded="false" hide="false" name="Default">
+      <contextParameter comment="" name="directory_File" prompt="directory_File?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCkPR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="directory_File_stg" prompt="directory_File_stg?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCkfR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="directory_Archive" prompt="directory_Archive?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCkvR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="filemask_commandes_web" prompt="filemask_commandes_web?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCk_R-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="filemask_produits" prompt="filemask_produits?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMClPR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="cnx_snowflake_account" prompt="cnx_snowflake_account?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMClfR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="cnx_snowflake_database" prompt="cnx_snowflake_database?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMClvR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="cnx_snowflake_password" prompt="cnx_snowflake_password?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_Password" value="" internalId="_AOMCl_R-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="cnx_snowflake_role" prompt="cnx_snowflake_role?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCmPR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="cnx_snowflake_warehouse" prompt="cnx_snowflake_warehouse?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCmfR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="cnx_snowflake_loginTimeout" prompt="cnx_snowflake_loginTimeout?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCmvR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="cnx_snowflake_dbSchema_bronze" prompt="cnx_snowflake_dbSchema_bronze?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCm_R-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="cnx_snowflake_dbSchema_gold" prompt="cnx_snowflake_dbSchema_gold?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCnPR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="cnx_snowflake_dbSchema_silver" prompt="cnx_snowflake_dbSchema_silver?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCnfR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="cnx_snowflake_jdbcUrlSuffix" prompt="cnx_snowflake_jdbcUrlSuffix?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCnvR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="cnx_snowflake_userId" prompt="cnx_snowflake_userId?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCn_R-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="cnx_snowflake_jdbcParameters" prompt="cnx_snowflake_jdbcParameters?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCoPR-EfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="target_table" prompt="target_table?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_fToxcPSbEfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="sheet_name" prompt="sheet_name?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_fToxcfSbEfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="onglet_produits" prompt="onglet_produits?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_fToxcvSbEfGY9txWp0pZAA"/>
+    </context>
+    <parameters>
+      <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
+      <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
+      <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+      <elementParameter field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+      <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="false" show="false"/>
+      <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="false" show="false"/>
+      <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false" show="false"/>
+      <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000" show="false"/>
+      <elementParameter field="CHECK" name="STARTABLE" value="true"/>
+      <elementParameter field="ICON_SELECTION" name="ICONSELECTION" value=""/>
+      <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false" show="false"/>
+      <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+      <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+      <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;C:/Talend_Studio/Talend-Studio-20250226_1030-V8.0.1/workspace/in.csv&quot;" show="false"/>
+      <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;;&quot;" show="false"/>
+      <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" value="false" show="false"/>
+      <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" value="ISO-8859-15" show="false"/>
+      <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+      <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value="" show="false"/>
+      <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="ORACLE_18" show="false"/>
+      <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+      <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:3n3HwX96aHyaVKEVcAQzHyvUXiJWxMpSKpCMQzkm" show="false"/>
+      <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+      <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning" show="false"/>
+      <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning" show="false"/>
+      <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="false" show="false"/>
+      <elementParameter field="CHECK" name="DISABLE_ERROR" value="false" show="false"/>
+      <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="true" show="false"/>
+      <elementParameter field="CHECK" name="DISABLE_INFO" value="true" show="false"/>
+      <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value="" show="false"/>
+      <elementParameter field="CHECK" name="HEADER_ENABLED" value="false" show="false"/>
+      <elementParameter field="TEXT" name="HEADER_LIBRARY" value="" show="false"/>
+      <elementParameter field="TEXT" name="HEADER_CODE" value="" show="false"/>
+      <elementParameter field="TEXT" name="HEADER_IMPORT" value="" show="false"/>
+      <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value="" show="false"/>
+      <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false" show="false"/>
+      <elementParameter field="TEXT" name="FOOTER_LIBRARY" value="" show="false"/>
+      <elementParameter field="TEXT" name="FOOTER_CODE" value="" show="false"/>
+      <elementParameter field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
+    </parameters>
+    <node componentName="tFileInputExcel" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="320" posY="160">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFileInputExcel_1" show="false"/>
+      <elementParameter field="TEXT" name="COMPONENT_NAME" value="tFileInputExcel" show="false"/>
+      <elementParameter field="TEXT" name="VERSION" value="0.102 (ALPHA)" show="false"/>
+      <elementParameter field="TEXT" name="FAMILY" value="File/Input" show="false"/>
+      <elementParameter field="CHECK" name="START" value="true" show="false"/>
+      <elementParameter field="CHECK" name="STARTABLE" value="true" show="false"/>
+      <elementParameter field="CHECK" name="SUBTREE_START" value="true" show="false"/>
+      <elementParameter field="CHECK" name="END_OF_FLOW" value="false" show="false"/>
+      <elementParameter field="TEXT" name="HELP" value="org.talend.help.tFileInputExcel" show="false"/>
+      <elementParameter field="DIRECTORY" name="IREPORT_PATH" value="" show="false"/>
+      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\Talend_Studio\Talend-Studio-20250226_1030-V8.0.1\configuration\lib\java" show="false"/>
+      <elementParameter field="CHECK" name="VERSION_2007" value="false"/>
+      <elementParameter field="FILE" name="FILENAME" value="context.directory_File + &quot;referentiels&quot;"/>
+      <elementParameter field="PASSWORD" name="PASSWORD" value="enc:system.encryption.key.v1:jIYCnsh1TTebO3bOxXrp+uKd8oWjYCR7vYt/+Vfh" show="false"/>
+      <elementParameter field="CHECK" name="ALL_SHEETS" value="false"/>
+      <elementParameter field="TABLE" name="SHEETLIST">
+        <elementValue elementRef="SHEETNAME" value="context.filemask_produits" id="0"/>
+        <elementValue elementRef="USE_REGEX" value="false" id="1"/>
+      </elementParameter>
+      <elementParameter field="TEXT" name="HEADER" value="1"/>
+      <elementParameter field="TEXT" name="FOOTER" value="0"/>
+      <elementParameter field="TEXT" name="LIMIT" value=""/>
+      <elementParameter field="CHECK" name="AFFECT_EACH_SHEET" value="false"/>
+      <elementParameter field="TEXT" name="FIRST_COLUMN" value="1"/>
+      <elementParameter field="TEXT" name="LAST_COLUMN" value=""/>
+      <elementParameter field="CHECK" name="DIE_ON_ERROR" value="false"/>
+      <elementParameter field="CHECK" name="ADVANCED_SEPARATOR" value="false"/>
+      <elementParameter field="TEXT" name="THOUSANDS_SEPARATOR" value="&quot;,&quot;" show="false"/>
+      <elementParameter field="TEXT" name="DECIMAL_SEPARATOR" value="&quot;.&quot;" show="false"/>
+      <elementParameter field="CHECK" name="TRIMALL" value="true"/>
+      <elementParameter field="TABLE" name="TRIMSELECT" show="false">
+        <elementValue elementRef="SCHEMA_COLUMN" value="produit_id" id="0"/>
+        <elementValue elementRef="TRIM" value="true" id="1"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="libelle" id="2"/>
+        <elementValue elementRef="TRIM" value="true" id="3"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="categorie" id="4"/>
+        <elementValue elementRef="TRIM" value="true" id="5"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="sous_categorie" id="6"/>
+        <elementValue elementRef="TRIM" value="true" id="7"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="marque" id="8"/>
+        <elementValue elementRef="TRIM" value="true" id="9"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="prix_catalogue" id="10"/>
+        <elementValue elementRef="TRIM" value="true" id="11"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="cout_unitaire" id="12"/>
+        <elementValue elementRef="TRIM" value="true" id="13"/>
+      </elementParameter>
+      <elementParameter field="CHECK" name="CONVERTDATETOSTRING" value="false" show="false"/>
+      <elementParameter field="TABLE" name="DATESELECT" show="false">
+        <elementValue elementRef="SCHEMA_COLUMN" value="produit_id" id="0"/>
+        <elementValue elementRef="CONVERTDATE" value="false" id="1"/>
+        <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;" id="2"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="libelle" id="3"/>
+        <elementValue elementRef="CONVERTDATE" value="false" id="4"/>
+        <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;" id="5"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="categorie" id="6"/>
+        <elementValue elementRef="CONVERTDATE" value="false" id="7"/>
+        <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;" id="8"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="sous_categorie" id="9"/>
+        <elementValue elementRef="CONVERTDATE" value="false" id="10"/>
+        <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;" id="11"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="marque" id="12"/>
+        <elementValue elementRef="CONVERTDATE" value="false" id="13"/>
+        <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;" id="14"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="prix_catalogue" id="15"/>
+        <elementValue elementRef="CONVERTDATE" value="false" id="16"/>
+        <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;" id="17"/>
+        <elementValue elementRef="SCHEMA_COLUMN" value="cout_unitaire" id="18"/>
+        <elementValue elementRef="CONVERTDATE" value="false" id="19"/>
+        <elementValue elementRef="PATTERN" value="&quot;MM-dd-yyyy&quot;" id="20"/>
+      </elementParameter>
+      <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;"/>
+      <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+      <elementParameter field="CHECK" name="READ_REAL_VALUE" value="false"/>
+      <elementParameter field="CHECK" name="FORMAT_DATE_CELLS" value="true"/>
+      <elementParameter field="CHECK" name="STOPREAD_ON_EMPTYROW" value="false"/>
+      <elementParameter field="CHECK" name="NOVALIDATE_ON_CELL" value="false"/>
+      <elementParameter field="CHECK" name="SUPPRESS_WARN" value="false"/>
+      <elementParameter field="CLOSED_LIST" name="GENERATION_MODE" value="USER_MODE" show="false"/>
+      <elementParameter field="CHECK" name="INCLUDE_PHONETICRUNS" value="true" show="false"/>
+      <elementParameter field="CHECK" name="CONFIGURE_INFLATION_RATIO" value="false" show="false"/>
+      <elementParameter field="TEXT" name="INFLATION_RATIO" value="" show="false"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <metadata connector="FLOW" name="tFileInputExcel_1">
+        <column comment="" key="false" length="255" name="produit_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="50" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="libelle" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="255" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="categorie" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="100" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="sous_categorie" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="100" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="marque" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="100" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="prix_catalogue" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="50" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="cout_unitaire" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="255" usefulColumn="true"/>
+      </metadata>
+      <metadata connector="REJECT" name="REJECT">
+        <column comment="" key="false" length="255" name="produit_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="50" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="libelle" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="255" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="categorie" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="100" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="sous_categorie" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="100" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="marque" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="100" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="prix_catalogue" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="50" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="cout_unitaire" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="255" usefulColumn="true"/>
+        <column defaultValue="" key="false" length="255" name="errorCode" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+        <column defaultValue="" key="false" length="255" name="errorMessage" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      </metadata>
+    </node>
+    <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="560" posY="160">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMap_1" show="false"/>
+      <elementParameter field="TEXT" name="COMPONENT_NAME" value="tMap" show="false"/>
+      <elementParameter field="TEXT" name="VERSION" value="2.1 (ALPHA)" show="false"/>
+      <elementParameter field="TEXT" name="FAMILY" value="Processing" show="false"/>
+      <elementParameter field="CHECK" name="STARTABLE" value="false" show="false"/>
+      <elementParameter field="CHECK" name="SUBTREE_START" value="false" show="false"/>
+      <elementParameter field="CHECK" name="END_OF_FLOW" value="false" show="false"/>
+      <elementParameter field="TEXT" name="HELP" value="org.talend.help.tMap" show="false"/>
+      <elementParameter field="DIRECTORY" name="IREPORT_PATH" value="" show="false"/>
+      <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\Talend_Studio\Talend-Studio-20250226_1030-V8.0.1\configuration\lib\java" show="false"/>
+      <elementParameter field="EXTERNAL" name="MAP" value=""/>
+      <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
+      <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
+      <elementParameter field="IMAGE" name="PREVIEW" value="_on1HMPR7EfGY9txWp0pZAA-tMap_1-PREVIEW.bmp"/>
+      <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
+      <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
+      <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
+      <elementParameter field="TEXT" name="JACCARD" value="0" show="false"/>
+      <elementParameter field="CHECK" name="ENABLE_AUTO_CONVERT_TYPE" value="false" show="false"/>
+      <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
+      <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="true"/>
+      <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+      <metadata connector="FLOW" label="snowflake" name="out1">
+        <column comment="" key="false" length="255" name="produit_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="50" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="libelle" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="255" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="categorie" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="100" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="sous_categorie" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="100" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="marque" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="100" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="prix_catalogue" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="50" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="cout_unitaire" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="255" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="fichier_source" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="255" usefulColumn="true"/>
+        <column comment="" key="false" length="-1" name="charge_le" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Date" originalLength="255" usefulColumn="true"/>
+        <column comment="" key="false" length="-1" name="execution_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Long" originalLength="-1" usefulColumn="true"/>
+      </metadata>
+      <nodeData xsi:type="TalendMapper:MapperData">
+        <uiProperties/>
+        <varTables sizeState="INTERMEDIATE" name="Var" minimized="true"/>
+        <outputTables sizeState="INTERMEDIATE" name="out1">
+          <mapperTableEntries name="produit_id" expression="row1.produit_id" type="id_String" nullable="true"/>
+          <mapperTableEntries name="libelle" expression="row1.libelle" type="id_String" nullable="true"/>
+          <mapperTableEntries name="categorie" expression="row1.categorie" type="id_String" nullable="true"/>
+          <mapperTableEntries name="sous_categorie" expression="row1.sous_categorie" type="id_String" nullable="true"/>
+          <mapperTableEntries name="marque" expression="row1.marque" type="id_String" nullable="true"/>
+          <mapperTableEntries name="prix_catalogue" expression="row1.prix_catalogue" type="id_String" nullable="true"/>
+          <mapperTableEntries name="cout_unitaire" expression="row1.cout_unitaire" type="id_String" nullable="true"/>
+          <mapperTableEntries name="fichier_source" expression="((String)globalMap.get(&quot;tFileList_1_CURRENT_FILE&quot;))" type="id_String" nullable="true"/>
+          <mapperTableEntries name="charge_le" expression="TalendDate.getCurrentDate() " type="id_Date" nullable="true"/>
+          <mapperTableEntries name="execution_id" expression="Long.valueOf(TalendDate.formatDate(&quot;yyMMddHHmmss&quot;,TalendDate.getCurrentDate()))" type="id_Long" nullable="true"/>
+        </outputTables>
+        <inputTables sizeState="INTERMEDIATE" name="row1" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
+          <mapperTableEntries name="produit_id" type="id_String" nullable="true"/>
+          <mapperTableEntries name="libelle" type="id_String" nullable="true"/>
+          <mapperTableEntries name="categorie" type="id_String" nullable="true"/>
+          <mapperTableEntries name="sous_categorie" type="id_String" nullable="true"/>
+          <mapperTableEntries name="marque" type="id_String" nullable="true"/>
+          <mapperTableEntries name="prix_catalogue" type="id_String" nullable="true"/>
+          <mapperTableEntries name="cout_unitaire" type="id_String" nullable="true"/>
+        </inputTables>
+      </nodeData>
+    </node>
+    <node componentName="SnowflakeOutput" componentVersion="1" offsetLabelX="0" offsetLabelY="0" posX="880" posY="160">
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBOutput_1" show="false"/>
+      <elementParameter field="TEXT" name="COMPONENT_NAME" value="Output" show="false"/>
+      <elementParameter field="TECHNICAL" name="TACOKIT_COMPONENT_ID" value="c25vd2ZsYWtlI1Nub3dmbGFrZSNPdXRwdXQ" show="false"/>
+      <elementParameter field="TEXT" name="VERSION" value="1" show="false"/>
+      <elementParameter field="TEXT" name="FAMILY" value="Snowflake" show="false"/>
+      <elementParameter field="CHECK" name="STARTABLE" value="false" show="false"/>
+      <elementParameter field="CHECK" name="SUBTREE_START" value="false" show="false"/>
+      <elementParameter field="CHECK" name="END_OF_FLOW" value="true" show="false"/>
+      <elementParameter field="TEXT" name="HELP" value="HELP" show="false"/>
+      <elementParameter field="DIRECTORY" name="IREPORT_PATH" value="" show="false"/>
+      <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="" show="false"/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
+      <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+      <elementParameter field="TEXT" name="configuration.dataSet.dataStore.account" value="context.cnx_snowflake_account" show="false"/>
+      <elementParameter field="CLOSED_LIST" name="configuration.dataSet.dataStore.snowflakeAuth.authenticationType" value="BASIC" show="false"/>
+      <elementParameter field="CLOSED_LIST" name="configuration.dataSet.dataStore.snowflakeAuth.grantType" value="CLIENT_CREDENTIALS" show="false"/>
+      <elementParameter field="CHECK" name="configuration.dataSet.dataStore.shareConnection" value="false" show="false"/>
+      <elementParameter field="TACOKIT_VALUE_SELECTION" name="configuration.dataSet.tableName" value="context.target_table"/>
+      <elementParameter field="CLOSED_LIST" name="configuration.snowflakeOutputCommonConfig.tableAction" value="DROP_IF_EXISTS_AND_CREATE"/>
+      <elementParameter field="CLOSED_LIST" name="configuration.snowflakeOutputCommonConfig.dataAction" value="INSERT"/>
+      <elementParameter field="COLUMN_LIST" name="configuration.snowflakeOutputCommonConfig.upsertKeyColumn" value="produit_id" show="false"/>
+      <elementParameter field="CHECK" name="configuration.dieOnError" value="false"/>
+      <elementParameter field="CHECK" name="configuration.dataSet.dataStore.autoCommit" value="true" show="false"/>
+      <elementParameter field="TEXT" name="configuration.dataSet.dataStore.loginTimeout" value="15" show="false"/>
+      <elementParameter field="TEXT" name="configuration.dataSet.dataStore.jdbcUrlSuffix" value=".snowflakecomputing.com" show="false"/>
+      <elementParameter field="CHECK" name="configuration.snowflakeOutputCommonConfig.convertColumnsAndTableToUppercase" value="true"/>
+      <elementParameter field="CHECK" name="configuration.snowflakeOutputCommonConfig.useSchemaKeysForUpsert" value="true" show="false"/>
+      <elementParameter field="CHECK" name="configuration.snowflakeOutputCommonConfig.enforceDatabaseSchema" value="false"/>
+      <elementParameter field="CHECK" name="configuration.snowflakeOutputCommonConfig.usePersonalDBType" value="false"/>
+      <elementParameter field="TABLE" name="configuration.snowflakeOutputCommonConfig.columnAndDBTypes" show="false"/>
+      <elementParameter field="CHECK" name="configuration.snowflakeOutputCommonConfig.useDateMapping" value="false"/>
+      <elementParameter field="CLOSED_LIST" name="configuration.snowflakeOutputCommonConfig.dateMapping" value="DATE" show="false"/>
+      <elementParameter field="CHECK" name="configuration.snowflakeOutputCommonConfig.useDBMappingFile" value="false"/>
+      <elementParameter field="CHECK" name="configuration.snowflakeOutputCommonConfig.useVectors" value="false"/>
+      <elementParameter field="TABLE" name="configuration.snowflakeOutputCommonConfig.vectorConfigs" show="false"/>
+      <elementParameter field="CHECK" name="configuration.convertEmptyStringsToNull" value="false"/>
+      <elementParameter field="CHECK" name="configuration.useSchemaDatePattern" value="false"/>
+      <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+      <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_1"/>
+      <elementParameter field="TECHNICAL" name="configuration.dataSet.__version" value="-1" show="false"/>
+      <elementParameter field="TECHNICAL" name="configuration.dataSet.dataStore.__version" value="-1" show="false"/>
+      <elementParameter field="TEXT" name="DATASTORE_PATH" value="configuration.dataSet.dataStore" show="false"/>
+      <metadata connector="FLOW" label="snowflake" name="tDBOutput_1">
+        <column comment="" key="false" length="255" name="produit_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="50" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="libelle" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="255" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="categorie" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="100" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="sous_categorie" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="100" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="marque" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="100" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="prix_catalogue" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="50" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="cout_unitaire" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="255" usefulColumn="true"/>
+        <column comment="" key="false" length="255" name="fichier_source" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="255" usefulColumn="true"/>
+        <column comment="" key="false" length="-1" name="charge_le" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Date" originalLength="255" usefulColumn="true"/>
+        <column comment="" key="false" length="-1" name="execution_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Long" originalLength="-1" usefulColumn="true"/>
+      </metadata>
+      <metadata connector="LOOKUP" name="LOOKUP"/>
+      <metadata connector="MERGE" name="MERGE"/>
+      <metadata connector="reject" name="reject">
+        <column comment="" defaultValue="" key="false" length="255" name="columnName" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+        <column comment="" defaultValue="" key="false" length="255" name="rowNumber" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+        <column comment="" defaultValue="" key="false" length="255" name="category" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+        <column comment="" defaultValue="" key="false" length="255" name="character" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+        <column comment="" defaultValue="" key="false" length="255" name="errorMessage" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+        <column comment="" defaultValue="" key="false" length="255" name="byteOffset" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+        <column comment="" defaultValue="" key="false" length="255" name="line" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+        <column comment="" defaultValue="" key="false" length="255" name="sqlState" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+        <column comment="" defaultValue="" key="false" length="255" name="code" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      </metadata>
+    </node>
+    <connection connectorName="FLOW" label="row1" lineStyle="0" metaname="tFileInputExcel_1" offsetLabelX="0" offsetLabelY="0" source="tFileInputExcel_1" target="tMap_1">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+        <elementValue elementRef="TRACE_COLUMN" value="produit_id" id="0"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="1"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="2"/>
+        <elementValue elementRef="TRACE_COLUMN" value="prix_catalogue" id="3"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="4"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="5"/>
+        <elementValue elementRef="TRACE_COLUMN" value="categorie" id="6"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="7"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="8"/>
+        <elementValue elementRef="TRACE_COLUMN" value="sous_categorie" id="9"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="10"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="11"/>
+        <elementValue elementRef="TRACE_COLUMN" value="libelle" id="12"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="13"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="14"/>
+        <elementValue elementRef="TRACE_COLUMN" value="cout_unitaire" id="15"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="16"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="17"/>
+        <elementValue elementRef="TRACE_COLUMN" value="marque" id="18"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="19"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="20"/>
+      </elementParameter>
+      <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="row1" show="false"/>
+    </connection>
+    <connection connectorName="FLOW" label="out1" lineStyle="0" metaname="out1" offsetLabelX="0" offsetLabelY="0" source="tMap_1" target="tDBOutput_1">
+      <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+        <elementValue elementRef="TRACE_COLUMN" value="fichier_source" id="0"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="1"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="2"/>
+        <elementValue elementRef="TRACE_COLUMN" value="execution_id" id="3"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="4"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="5"/>
+        <elementValue elementRef="TRACE_COLUMN" value="charge_le" id="6"/>
+        <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true" id="7"/>
+        <elementValue elementRef="TRACE_COLUMN_CONDITION" value="" id="8"/>
+      </elementParameter>
+      <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="out1" show="false"/>
+    </connection>
+    <subjob>
+      <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFileInputExcel_1" show="false"/>
+      <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;93;185" show="false"/>
+      <elementParameter field="COLOR" name="SUBJOB_COLOR" value="0;93;185"/>
+    </subjob>
+  </model:JobletProcess>
+  <TalendProperties:ByteArray/>
+</xmi:XMI>
