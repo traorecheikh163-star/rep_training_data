@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_PInggOgHEfGiX5Aaf51uAA" confirmationNeeded="false" hide="false" name="Default">
-  <contextParameter xmi:id="_B_l38OgLEfGiX5Aaf51uAA" comment="" name="directory_File_Caisses" prompt="directory_File_Caisses?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
-  <contextParameter xmi:id="_McciMOjYEfGi0dMIpxkMVA" comment="" name="directory_File_stg_Caisses" prompt="directory_File_stg_Caisses?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
-  <contextParameter xmi:id="_hXSjMO5kEfGt0qzbU5mBtw" comment="" name="directory_Archive_Caisses" prompt="directory_Archive_Caisses?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_B_l38OgLEfGiX5Aaf51uAA" comment="" name="directory_File" prompt="directory_File?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_McciMOjYEfGi0dMIpxkMVA" comment="" name="directory_File_stg" prompt="directory_File_stg?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_hXSjMO5kEfGt0qzbU5mBtw" comment="" name="directory_Archive" prompt="directory_Archive?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_le2BcPPVEfGpCKTlGlPYuQ" comment="" name="filemask_commandes_web" prompt="filemask_commandes_web?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
 </talendfile:ContextType>
