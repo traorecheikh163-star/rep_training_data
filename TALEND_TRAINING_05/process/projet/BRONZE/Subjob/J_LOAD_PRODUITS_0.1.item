@@ -18,9 +18,9 @@
     <contextParameter comment="" name="directory_Archive" prompt="directory_Archive?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_5WCtzvR3EfGY9txWp0pZAA"/>
     <contextParameter comment="" name="filemask_commandes_web" prompt="filemask_commandes_web?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_5WCtz_R3EfGY9txWp0pZAA"/>
     <contextParameter comment="" name="filemask_produits" prompt="filemask_produits?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMClPR-EfGY9txWp0pZAA"/>
-    <contextParameter comment="" name="target_table" prompt="target_table?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_fToxcPSbEfGY9txWp0pZAA"/>
-    <contextParameter comment="" name="sheet_name" prompt="sheet_name?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_fToxcfSbEfGY9txWp0pZAA"/>
-    <contextParameter comment="" name="onglet_produits" prompt="onglet_produits?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_fToxcvSbEfGY9txWp0pZAA"/>
+    <contextParameter comment="" name="target_table" prompt="target_table?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_fToxcPSbEfGY9txWp0pZAA"/>
+    <contextParameter comment="" name="sheet_name_produits" prompt="sheet_name_produits?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_fToxcfSbEfGY9txWp0pZAA"/>
+    <contextParameter comment="" name="onglet_produits" prompt="onglet_produits?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_fToxcvSbEfGY9txWp0pZAA"/>
   </context>
   <parameters>
     <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
@@ -282,7 +282,7 @@
     <elementParameter field="PASSWORD" name="PASSWORD" value="enc:system.encryption.key.v1:wUXY3WnWEsEXTfhdNps8BVXvQ4l8bVvQJ12mQopU"/>
     <elementParameter field="CHECK" name="ALL_SHEETS" value="false"/>
     <elementParameter field="TABLE" name="SHEETLIST">
-      <elementValue elementRef="SHEETNAME" value="context.sheet_name" id="0"/>
+      <elementValue elementRef="SHEETNAME" value="context.sheet_name_produits" id="0"/>
       <elementValue elementRef="USE_REGEX" value="false" id="1"/>
     </elementParameter>
     <elementParameter field="TEXT" name="HEADER" value="1"/>
@@ -448,7 +448,7 @@
     <elementParameter field="CLOSED_LIST" name="configuration.dataSet.dataStore.snowflakeAuth.authenticationType" value="BASIC" show="false"/>
     <elementParameter field="CLOSED_LIST" name="configuration.dataSet.dataStore.snowflakeAuth.grantType" value="CLIENT_CREDENTIALS" show="false"/>
     <elementParameter field="CHECK" name="configuration.dataSet.dataStore.shareConnection" value="false" show="false"/>
-    <elementParameter field="TACOKIT_VALUE_SELECTION" name="configuration.dataSet.tableName" value="context.target_table"/>
+    <elementParameter field="TACOKIT_VALUE_SELECTION" name="configuration.dataSet.tableName" value="&quot;PRODUITS&quot;"/>
     <elementParameter field="CLOSED_LIST" name="configuration.snowflakeOutputCommonConfig.tableAction" value="DROP_IF_EXISTS_AND_CREATE"/>
     <elementParameter field="CLOSED_LIST" name="configuration.snowflakeOutputCommonConfig.dataAction" value="INSERT"/>
     <elementParameter field="COLUMN_LIST" name="configuration.snowflakeOutputCommonConfig.upsertKeyColumn" value="produit_id" show="false"/>

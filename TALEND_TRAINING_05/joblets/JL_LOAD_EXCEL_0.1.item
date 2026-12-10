@@ -19,9 +19,9 @@
       <contextParameter comment="" name="cnx_snowflake_jdbcUrlSuffix" prompt="cnx_snowflake_jdbcUrlSuffix?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCnvR-EfGY9txWp0pZAA"/>
       <contextParameter comment="" name="cnx_snowflake_userId" prompt="cnx_snowflake_userId?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCn_R-EfGY9txWp0pZAA"/>
       <contextParameter comment="" name="cnx_snowflake_jdbcParameters" prompt="cnx_snowflake_jdbcParameters?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_AOMCoPR-EfGY9txWp0pZAA"/>
-      <contextParameter comment="" name="target_table" prompt="target_table?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_fToxcPSbEfGY9txWp0pZAA"/>
-      <contextParameter comment="" name="sheet_name" prompt="sheet_name?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_fToxcfSbEfGY9txWp0pZAA"/>
-      <contextParameter comment="" name="onglet_produits" prompt="onglet_produits?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_fToxcvSbEfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="target_table" prompt="target_table?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_fToxcPSbEfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="sheet_name_produits" prompt="sheet_name_produits?" promptNeeded="false" repositoryContextId="_PH7kAOgHEfGiX5Aaf51uAA" type="id_String" value="" internalId="_fToxcfSbEfGY9txWp0pZAA"/>
+      <contextParameter comment="" name="onglet_produits" prompt="onglet_produits?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_fToxcvSbEfGY9txWp0pZAA"/>
     </context>
     <parameters>
       <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>

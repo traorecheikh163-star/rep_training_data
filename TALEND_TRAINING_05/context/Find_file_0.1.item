@@ -5,7 +5,10 @@
   <contextParameter xmi:id="_hXSjMO5kEfGt0qzbU5mBtw" comment="" name="directory_Archive" prompt="directory_Archive?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
   <contextParameter xmi:id="_le2BcPPVEfGpCKTlGlPYuQ" comment="" name="filemask_commandes_web" prompt="filemask_commandes_web?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
   <contextParameter xmi:id="_5llJIPR4EfGY9txWp0pZAA" comment="" name="filemask_produits" prompt="filemask_produits?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
-  <contextParameter xmi:id="_SvtG4PSHEfGY9txWp0pZAA" comment="" name="sheet_name" prompt="sheet_name?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
-  <contextParameter xmi:id="_SvtG4fSHEfGY9txWp0pZAA" comment="" name="target_table" prompt="target_table?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
-  <contextParameter xmi:id="_SvtG4vSHEfGY9txWp0pZAA" comment="" name="onglet_produits" prompt="onglet_produits?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_SvtG4PSHEfGY9txWp0pZAA" comment="" name="sheet_name_produits" prompt="sheet_name_produits?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_lYhPwPTBEfGloJr9JMNIMw" comment="" name="filemask_magasins" prompt="filemask_magasins?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_exd3sPTLEfGloJr9JMNIMw" comment="" name="filemask_clients_crm" prompt="filemask_clients_crm?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_tUHaEPTREfGloJr9JMNIMw" comment="" name="filemask_frequentation" prompt="filemask_frequentation?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_tUHaEfTREfGloJr9JMNIMw" comment="" name="sheet_name_frequentation" prompt="sheet_name_frequentation?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_OQiMQPTcEfGloJr9JMNIMw" comment="" name="filemask_evenements_fidelite" prompt="filemask_evenements_fidelite?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
 </talendfile:ContextType>

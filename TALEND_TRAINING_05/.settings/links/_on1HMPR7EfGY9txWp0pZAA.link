@@ -19,14 +19,8 @@
       "id" : "_5llJIPR4EfGY9txWp0pZAA",
       "name" : "filemask_produits"
     }, {
-      "id" : "_SvtG4fSHEfGY9txWp0pZAA",
-      "name" : "target_table"
-    }, {
       "id" : "_SvtG4PSHEfGY9txWp0pZAA",
-      "name" : "sheet_name"
-    }, {
-      "id" : "_SvtG4vSHEfGY9txWp0pZAA",
-      "name" : "onglet_produits"
+      "name" : "sheet_name_produits"
     } ]
   }, {
     "contextName" : "Default",

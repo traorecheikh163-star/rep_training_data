@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_v1PFQPTMEfGloJr9JMNIMw" name="client_crm_projet" dataPackage="_v1PFQfTMEfGloJr9JMNIMw" Server="Localhost 127.0.0.1" FilePath="C:/Talend_Studio/talend_file/Input_dir/crm/clients_crm.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_v1PFQfTMEfGloJr9JMNIMw" name="default" dataManager="_v1PFQPTMEfGloJr9JMNIMw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_v1PFQvTMEfGloJr9JMNIMw" id="_TgjusPTMEfGloJr9JMNIMw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_v1PFQ_TMEfGloJr9JMNIMw" label="client_id" length="255" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_v1PFRPTMEfGloJr9JMNIMw" label="nom" length="255" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_v1PFRfTMEfGloJr9JMNIMw" label="email" length="255" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_v1PFRvTMEfGloJr9JMNIMw" label="ville" length="255" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_v1PFR_TMEfGloJr9JMNIMw" label="segment" length="255" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_v1PFSPTMEfGloJr9JMNIMw" label="date_inscription" length="255" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_v1PFSfTMEfGloJr9JMNIMw" label="consentement_marketing" length="255" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
