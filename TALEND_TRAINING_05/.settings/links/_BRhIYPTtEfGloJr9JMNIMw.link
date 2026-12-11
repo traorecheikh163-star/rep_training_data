@@ -1,0 +1,84 @@
+{
+  "itemId" : "_BRhIYPTtEfGloJr9JMNIMw",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_efALwOfzEfGiX5Aaf51uAA",
+    "parameterList" : [ {
+      "id" : "_efTGsefzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_account"
+    }, {
+      "id" : "_efTGsufzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_database"
+    }, {
+      "id" : "_efTGtOfzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_jdbcParameters"
+    }, {
+      "id" : "_efTGtefzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_userId"
+    }, {
+      "id" : "_efTGtufzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_warehouse"
+    }, {
+      "id" : "_efTGt-fzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_role"
+    }, {
+      "id" : "_efTGuOfzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_jdbcUrlSuffix"
+    }, {
+      "id" : "_efTGuefzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_loginTimeout"
+    }, {
+      "id" : "_efTGuufzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_password"
+    }, {
+      "id" : "_bwAIAfLtEfG7bZzPa536Kg",
+      "name" : "cnx_snowflake_dbSchema_bronze"
+    }, {
+      "id" : "_ydq9UPLuEfG7bZzPa536Kg",
+      "name" : "cnx_snowflake_dbSchema_gold"
+    }, {
+      "id" : "_wJjsMPMbEfGKf6B5xyd4Lw",
+      "name" : "cnx_snowflake_dbSchema_silver"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_PH7kAOgHEfGiX5Aaf51uAA",
+    "parameterList" : [ {
+      "id" : "_B_l38OgLEfGiX5Aaf51uAA",
+      "name" : "directory_File"
+    }, {
+      "id" : "_McciMOjYEfGi0dMIpxkMVA",
+      "name" : "directory_File_stg"
+    }, {
+      "id" : "_hXSjMO5kEfGt0qzbU5mBtw",
+      "name" : "directory_Archive"
+    }, {
+      "id" : "_le2BcPPVEfGpCKTlGlPYuQ",
+      "name" : "filemask_commandes_web"
+    }, {
+      "id" : "_5llJIPR4EfGY9txWp0pZAA",
+      "name" : "filemask_produits"
+    }, {
+      "id" : "_SvtG4PSHEfGY9txWp0pZAA",
+      "name" : "sheet_name_produits"
+    }, {
+      "id" : "_lYhPwPTBEfGloJr9JMNIMw",
+      "name" : "filemask_magasins"
+    }, {
+      "id" : "_exd3sPTLEfGloJr9JMNIMw",
+      "name" : "filemask_clients_crm"
+    }, {
+      "id" : "_tUHaEPTREfGloJr9JMNIMw",
+      "name" : "filemask_frequentation"
+    }, {
+      "id" : "_tUHaEfTREfGloJr9JMNIMw",
+      "name" : "sheet_name_frequentation"
+    }, {
+      "id" : "_OQiMQPTcEfGloJr9JMNIMw",
+      "name" : "filemask_evenements_fidelite"
+    }, {
+      "id" : "_2ZoY0PTsEfGloJr9JMNIMw",
+      "name" : "filemask_promotions"
+    } ]
+  } ]
+}

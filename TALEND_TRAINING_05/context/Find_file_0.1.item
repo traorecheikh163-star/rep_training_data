@@ -11,4 +11,6 @@
   <contextParameter xmi:id="_tUHaEPTREfGloJr9JMNIMw" comment="" name="filemask_frequentation" prompt="filemask_frequentation?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
   <contextParameter xmi:id="_tUHaEfTREfGloJr9JMNIMw" comment="" name="sheet_name_frequentation" prompt="sheet_name_frequentation?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
   <contextParameter xmi:id="_OQiMQPTcEfGloJr9JMNIMw" comment="" name="filemask_evenements_fidelite" prompt="filemask_evenements_fidelite?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_2ZoY0PTsEfGloJr9JMNIMw" comment="" name="filemask_promotions" prompt="filemask_promotions?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_v2CMIPTwEfGloJr9JMNIMw" comment="" name="filemask_couts_logistiques" prompt="filemask_couts_logistiques?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
 </talendfile:ContextType>
