@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendJSON="http://www.talend.org/json" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendJSON:JSONFileConnection xmi:id="_6d3lgPVIEfGGmt068pL78g" name="json_web" id="_6dmfwPVIEfGGmt068pL78g" dataPackage="_6d4Ml_VIEfGGmt068pL78g" JSONFilePath="C:/Talend_Studio/talend_file/Output_dir/Archive/web/commandes_web_202603.json" Encoding="UTF-8" readbyMode="JSONPATH">
+    <schema xmi:id="_6d4MkPVIEfGGmt068pL78g" LimitBoucle="50" AbsoluteXPathQuery="$.lignes[*]" flag="ROOT">
+      <schemaTargets xmi:id="_NTJsoPVNEfGGmt068pL78g" RelativeXPathQuery="produit_id" TagName="produit_id"/>
+      <schemaTargets xmi:id="_NTJsofVNEfGGmt068pL78g" RelativeXPathQuery="quantite" TagName="quantite"/>
+      <schemaTargets xmi:id="_NTJsovVNEfGGmt068pL78g" RelativeXPathQuery="prix_unitaire" TagName="prix_unitaire"/>
+      <schemaTargets xmi:id="_NTJso_VNEfGGmt068pL78g" RelativeXPathQuery="remise_pct" TagName="remise_pct"/>
+    </schema>
+  </TalendJSON:JSONFileConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_6d4Ml_VIEfGGmt068pL78g" name="default" dataManager="_6d3lgPVIEfGGmt068pL78g">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_6d4MmPVIEfGGmt068pL78g" id="_I4IXAPVGEfGGmt068pL78g" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_O55A8PVNEfGGmt068pL78g" label="produit_id" length="3" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_O55A8fVNEfGGmt068pL78g" label="quantite" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_O55A8vVNEfGGmt068pL78g" label="prix_unitaire" length="5" precision="3" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_O55A8_VNEfGGmt068pL78g" label="remise_pct" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

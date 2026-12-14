@@ -1,5 +1,5 @@
 {
-  "itemId" : "_I3GqcPTREfGloJr9JMNIMw",
+  "itemId" : "_kKLIEPWXEfG_GcMvX4hHfQ",
   "contextList" : [ {
     "contextName" : "Default",
     "repoId" : "_efALwOfzEfGiX5Aaf51uAA",
@@ -39,40 +39,6 @@
     }, {
       "id" : "_wJjsMPMbEfGKf6B5xyd4Lw",
       "name" : "cnx_snowflake_dbSchema_silver"
-    } ]
-  }, {
-    "contextName" : "Default",
-    "repoId" : "_PH7kAOgHEfGiX5Aaf51uAA",
-    "parameterList" : [ {
-      "id" : "_B_l38OgLEfGiX5Aaf51uAA",
-      "name" : "directory_File"
-    }, {
-      "id" : "_McciMOjYEfGi0dMIpxkMVA",
-      "name" : "directory_File_stg"
-    }, {
-      "id" : "_hXSjMO5kEfGt0qzbU5mBtw",
-      "name" : "directory_Archive"
-    }, {
-      "id" : "_le2BcPPVEfGpCKTlGlPYuQ",
-      "name" : "filemask_commandes_web"
-    }, {
-      "id" : "_5llJIPR4EfGY9txWp0pZAA",
-      "name" : "filemask_produits"
-    }, {
-      "id" : "_SvtG4PSHEfGY9txWp0pZAA",
-      "name" : "sheet_name_produits"
-    }, {
-      "id" : "_lYhPwPTBEfGloJr9JMNIMw",
-      "name" : "filemask_magasins"
-    }, {
-      "id" : "_exd3sPTLEfGloJr9JMNIMw",
-      "name" : "filemask_clients_crm"
-    }, {
-      "id" : "_tUHaEPTREfGloJr9JMNIMw",
-      "name" : "filemask_frequentation"
-    }, {
-      "id" : "_tUHaEfTREfGloJr9JMNIMw",
-      "name" : "sheet_name_frequentation"
     } ]
   } ]
 }
