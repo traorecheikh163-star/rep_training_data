@@ -239,7 +239,7 @@
     <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="" show="false"/>
     <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
     <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
-    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME___Purge_canal_magasin"/>
+    <elementParameter field="TEXT" name="LABEL" value="__UNIQUE_NAME___Purge_Ventes_canal_magasin"/>
     <elementParameter field="TEXT" name="configuration.dataSet.dataStore.account" value="context.cnx_snowflake_account" show="false"/>
     <elementParameter field="CLOSED_LIST" name="configuration.dataSet.dataStore.snowflakeAuth.authenticationType" value="BASIC" show="false"/>
     <elementParameter field="TEXT" name="configuration.dataSet.dataStore.snowflakeAuth.userId" value="context.cnx_snowflake_userId" show="false"/>
