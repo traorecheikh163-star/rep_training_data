@@ -125,7 +125,7 @@
     <elementParameter field="TEXT" name="HELP" value="org.talend.help.tJava" show="false"/>
     <elementParameter field="DIRECTORY" name="IREPORT_PATH" value="" show="false"/>
     <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\Talend_Studio\Talend-Studio-20250226_1030-V8.0.1\configuration\lib\java" show="false"/>
-    <elementParameter field="MEMO_EDITOR_JAVA" name="CODE" value="System.out.println(&quot;========================================&quot;);&#xD;&#xA;System.out.println(&quot;>>> [MASTER] Démarrage du chargement Bronze&quot;);&#xD;&#xA;System.out.println(&quot;>>> [MASTER] Date : &quot; + TalendDate.getCurrentDate());&#xD;&#xA;System.out.println(&quot;========================================&quot;);&#xD;&#xA;globalMap.put(&quot;master_BRONZE_start&quot;, System.currentTimeMillis());"/>
+    <elementParameter field="MEMO_EDITOR_JAVA" name="CODE" value="System.out.println(&quot;========================================&quot;);&#xD;&#xA;System.out.println(&quot;>>> [MASTER] Démarrage du chargement Silver&quot;);&#xD;&#xA;System.out.println(&quot;>>> [MASTER] Date : &quot; + TalendDate.getCurrentDate());&#xD;&#xA;System.out.println(&quot;========================================&quot;);&#xD;&#xA;globalMap.put(&quot;M_LOAD_SILVER_CHEIKH&quot;, System.currentTimeMillis());"/>
     <elementParameter field="MEMO_EDITOR_IMPORT" name="IMPORT" value="//import java.util.List;"/>
     <elementParameter field="TEXT" name="LABEL" value="tJava_START"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
@@ -143,7 +143,7 @@
     <elementParameter field="TEXT" name="HELP" value="org.talend.help.tJava" show="false"/>
     <elementParameter field="DIRECTORY" name="IREPORT_PATH" value="" show="false"/>
     <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\Talend_Studio\Talend-Studio-20250226_1030-V8.0.1\configuration\lib\java" show="false"/>
-    <elementParameter field="MEMO_EDITOR_JAVA" name="CODE" value="long start = (Long)globalMap.get(&quot;master_BRONZE_start&quot;);&#xD;&#xA;long duree = System.currentTimeMillis() - start;&#xD;&#xA;System.out.println(&quot;========================================&quot;);&#xD;&#xA;System.out.println(&quot;>>> [MASTER] Chargement Bronze terminé&quot;);&#xD;&#xA;System.out.println(&quot;>>> [MASTER] Durée : &quot; + (duree/1000) + &quot; secondes&quot;);&#xD;&#xA;System.out.println(&quot;========================================&quot;);"/>
+    <elementParameter field="MEMO_EDITOR_JAVA" name="CODE" value="long start = (Long)globalMap.get(&quot;M_LOAD_SILVER_CHEIKH&quot;);&#xD;&#xA;long duree = System.currentTimeMillis() - start;&#xD;&#xA;System.out.println(&quot;========================================&quot;);&#xD;&#xA;System.out.println(&quot;>>> [MASTER] Chargement SILVER terminé&quot;);&#xD;&#xA;System.out.println(&quot;>>> [MASTER] Durée : &quot; + (duree/1000) + &quot; secondes&quot;);&#xD;&#xA;System.out.println(&quot;========================================&quot;);"/>
     <elementParameter field="MEMO_EDITOR_IMPORT" name="IMPORT" value="//import java.util.List;"/>
     <elementParameter field="TEXT" name="LABEL" value="tJava_END"/>
     <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
